@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tic Tac Toe</title>
+    <style>
+        
+    </style>
+</head>
+<body class="bg-[#2F4858] text-center">
+    <div class="winner-container w-full h-screen hidden flex-col items-center justify-center bg-cover bg-center fixed">
+
+        <h1 id="msg" class="lg:text-[60px] md:text-[48px] text-[24px] text-[#ffd001] font-black"></h1>
+        <button id="new-btn"
+            class=" bg-[#3FC1C9] text-[#102A33] md:text-[18px] font-bold rounded-[25px] px-5 py-3.75 cursor-pointer hover:scale-95 duration-500">New
+            Game</button>
+    </div>
+
+    <main>
+        <h1 class="lg:text-[60px] md:text-[48px] text-[32px] font-black text-[#F1FAFD]
+]">Tic Tac Toe</h1>
+        <div class="container mx-auto flex items-center justify-center h-[70vh]">
+            <div class="game flex flex-wrap items-center justify-center h-[60vmin] w-[60vmin] gap-[1.5vmin]">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button id="reset-btn" class="reset-btn bg-[#3FC1C9] text-[#102A33] md:text-[18px] font-bold rounded-[25px] px-5 py-3.75 cursor-pointer hover:scale-95 duration-500">Reset Game</button>
+    </main>
+
+    <footer>
+        <div id="copyright-container">
+            <div class="flex md:flex-row flex-col md:justify-between w-full md:py-5 md:px-20 py-3 gap-5 items-center text-center text-white"
+                id="copyright">
+                <p>&copy; Atonu Roy Chowdhury. All rights reserved.</p>
+            </div>
+    
+        </div>
+    
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
